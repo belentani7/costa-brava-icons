@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="ocean-night" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D3B3A"/>
+      <stop offset="100%" stop-color="#061324"/>
+    </linearGradient>
+    <linearGradient id="hull-night" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E2D2D"/>
+      <stop offset="100%" stop-color="#0D1A1A"/>
+    </linearGradient>
+    <linearGradient id="accent-night" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="deck-night" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#78350F"/>
+      <stop offset="100%" stop-color="#431407"/>
+    </linearGradient>
+    <linearGradient id="moon-glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <radialGradient id="party-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#7C2D12" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow-strong" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Night ocean -->
+  <rect width="512" height="512" fill="url(#ocean-night)"/>
+  <!-- Subtle wave pattern -->
+  <path d="M0 380 Q128 350 256 380 T512 380 V512 H0Z" fill="#0D1A1A" opacity="0.3"/>
+  <path d="M0 420 Q128 390 256 420 T512 420 V512 H0Z" fill="#0D3B3A" opacity="0.2"/>
+  <!-- Catamaran as velero (single hull with party vibe) -->
+  <g transform="translate(80, 230) scale(3.5)">
+    <!-- Single hull (velero) -->
+    <path d="M0 95 L0 40 30 22 60 58 100 50 150 95Z" fill="url(#hull-night)"/>
+    <!-- Deck -->
+    <path d="M0 40 L150 40 135 32 15 32Z" fill="url(#deck-night)"/>
+    <!-- Mast -->
+    <rect x="68" y="-65" width="4" height="110" fill="#431407" rx="2"/>
+    <!-- Boom -->
+    <rect x="68" y="15" width="75" height="3" fill="#431407" rx="1.5" transform="rotate(-8 68 15)"/>
+    <!-- Mainsail (furled/reefed for party) -->
+    <path d="M70 -65 L70 12 140 -20Z" fill="#1E2D2D" opacity="0.9" filter="url(#soft-glow)"/>
+    <!-- Party lights on rigging -->
+    <g filter="url(#glow-strong)">
+      <circle cx="70" cy="-55" r="3" fill="#F97316"/>
+      <circle cx="85" cy="-45" r="2.5" fill="#FDE047"/>
+      <circle cx="100" cy="-35" r="3" fill="#F97316"/>
+      <circle cx="115" cy="-28" r="2.5" fill="#FDE047"/>
+      <circle cx="130" cy="-22" r="3" fill="#F97316"/>
+      <!-- String lights -->
+      <path d="M70 -55 Q100 -50 130 -22" stroke="#FDE047" stroke-width="1.5" fill="none" opacity="0.7"/>
+    </g>
+    <!-- Cockpit glow -->
+    <ellipse cx="75" cy="55" rx="35" ry="12" fill="url(#party-glow)" filter="url(#glow-strong)"/>
+    <!-- Speaker stacks -->
+    <rect x="25" y="50" width="12" height="25" fill="#1E2D2D" rx="2" filter="url(#soft-glow)"/>
+    <rect x="113" y="50" width="12" height="25" fill="#1E2D2D" rx="2" filter="url(#soft-glow)"/>
+  </g>
+  <!-- Moon -->
+  <circle cx="430" cy="80" r="55" fill="url(#moon-glow)" filter="url(#glow-strong)"/>
+  <!-- Moon reflection on water -->
+  <ellipse cx="430" cy="380" rx="50" ry="15" fill="#FEF3C7" opacity="0.15"/>
+  <!-- Stars -->
+  <g fill="#FEF3C7" filter="url(#glow-strong)">
+    <circle cx="120" cy="60" r="1.5"/>
+    <circle cx="380" cy="40" r="1"/>
+    <circle cx="200" cy="90" r="1.5"/>
+    <circle cx="450" cy="120" r="1"/>
+    <circle cx="80" cy="140" r="1.5"/>
+    <circle cx="320" cy="160" r="1"/>
+  </g>
+  <!-- Brand initial -->
+  <text x="480" y="490" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#FDE047" opacity="0.12" text-anchor="end">B</text>
+</svg>

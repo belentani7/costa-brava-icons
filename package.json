@@ -1,0 +1,47 @@
+{
+  "name": "@belentani/costa-brava-icons",
+  "version": "1.0.0",
+  "description": "Unified icon system for Costa Brava web apps — 4 brands, PWA-ready, multi-format",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-icons.mjs",
+    "generate:png": "node scripts/generate-png.mjs",
+    "generate:webp": "node scripts/generate-webp.mjs",
+    "validate": "node scripts/validate.mjs",
+    "publish:npm": "npm publish --access public"
+  },
+  "keywords": [
+    "icons",
+    "pwa",
+    "costa-brava",
+    "bluesail",
+    "catamaran",
+    "despedidas",
+    "design-system"
+  ],
+  "author": "BELENTANI",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./bluesail": "./dist/bluesail/index.mjs",
+    "./catamaran": "./dist/catamaran/index.mjs",
+    "./despedidas": "./dist/despedidas/index.mjs",
+    "./bluesail3d": "./dist/bluesail3d/index.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.0",
+    "svgo": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
