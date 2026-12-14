@@ -1,5 +1,8 @@
 # Costa Brava Icons — Unified Icon System
 
+> **BlueSails Fleet OS:** [https://bluesails-phone.vercel.app](https://bluesails-phone.vercel.app) — menú de todas las webs de la flota · **Web:** https://costa-brava-icons.vercel.app · **Repositorio:** belentani7/costa-brava-icons · © 2026 Todos los derechos reservados (UNLICENSED, sin licencia libre)
+
+
 > **4 brands, 1 design system, PWA-ready, multi-format**
 
 Unified icon package for the Costa Brava web ecosystem. Each brand has a distinct visual identity while sharing a cohesive design language.
