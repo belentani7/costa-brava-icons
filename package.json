@@ -1,94 +1,47 @@
 {
   "name": "@belentani/costa-brava-icons",
   "version": "1.0.0",
-  "private": true,
-  "description": "Unified icon system for Costa Brava web apps \u2014 4 brands, PWA-ready, multi-format",
+  "description": "Unified icon system for Costa Brava web apps — 4 brands, PWA-ready, multi-format",
+  "private": false,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "build:prod": "tsc && vite build --mode production",
-    "preview": "vite preview",
-    "typecheck": "tsc --noEmit",
-    "lint": "eslint . --ext ts,tsx --max-warnings 0",
-    "lint:fix": "eslint . --ext ts,tsx --fix",
-    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,css,scss,html}\"",
-    "check:format": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md,css,scss,html}\"",
-    "test": "vitest",
-    "test:run": "vitest run",
-    "test:ui": "vitest --ui",
-    "test:coverage": "vitest run --coverage",
-    "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build",
-    "clean": "rimraf dist build node_modules/.vite"
+    "build": "node scripts/build-icons.mjs",
+    "generate:png": "node scripts/generate-png.mjs",
+    "generate:webp": "node scripts/generate-webp.mjs",
+    "validate": "node scripts/validate.mjs",
+    "publish:npm": "npm publish --access public"
   },
-  "dependencies": {
-    "three": "0.187.0",
-    "gsap": "^3.12.5",
-    "zustand": "^4.5.0",
-    "@react-three/fiber": "^8.15.0",
-    "@react-three/drei": "^9.90.0",
-    "@react-three/postprocessing": "^2.16.0"
+  "keywords": [
+    "icons",
+    "pwa",
+    "costa-brava",
+    "bluesail",
+    "catamaran",
+    "despedidas",
+    "design-system"
+  ],
+  "author": "BELENTANI",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./bluesail": "./dist/bluesail/index.mjs",
+    "./catamaran": "./dist/catamaran/index.mjs",
+    "./despedidas": "./dist/despedidas/index.mjs",
+    "./bluesail3d": "./dist/bluesail3d/index.mjs"
   },
   "devDependencies": {
-    "@testing-library/jest-dom": "^6.1.0",
-    "@types/node": "^20.10.0",
-    "@types/react": "^18.2.0",
-    "@types/react-dom": "^18.2.0",
-    "@types/three": "^0.187.0",
-    "@typescript-eslint/eslint-plugin": "^6.13.0",
-    "@typescript-eslint/parser": "^6.13.0",
-    "@vitejs/plugin-react": "^4.2.0",
-    "eslint": "^8.55.0",
-    "eslint-plugin-react-hooks": "^4.6.0",
-    "eslint-plugin-react-refresh": "^0.4.5",
-    "jsdom": "^22.1.0",
-    "prettier": "^3.1.0",
-    "rimraf": "^5.0.5",
-    "typescript": "^5.3.0",
-    "vite": "^5.0.0",
-    "vite-plugin-glsl": "^1.3.0",
-    "vite-plugin-compression": "^0.5.1",
-    "vitest": "^1.0.0",
-    "@vitest/coverage-v8": "^1.0.0",
-    "playwright": "^1.40.0",
-    "@playwright/test": "^1.40.0"
+    "sharp": "^0.33.0",
+    "svgo": "^3.2.0"
   },
   "engines": {
-    "node": ">=20.0.0",
-    "pnpm": ">=8.0.0"
-  },
-  "packageManager": "pnpm@9.0.0",
-  "prettier": {
-    "singleQuote": true,
-    "trailingComma": "es5",
-    "tabWidth": 2,
-    "semi": true,
-    "printWidth": 100,
-    "bracketSpacing": true,
-    "arrowParens": "avoid",
-    "endOfLine": "lf"
-  },
-  "belentani": {
-    "projectType": "webgl-experience",
-    "renderer": "webgpu",
-    "threeVersion": "0.187.0",
-    "offlineFirst": true,
-    "vendorPath": "vendor/",
-    "assetsPath": "public/assets/",
-    "shadersPath": "src/shaders/",
-    "audioWorkletPath": "src/audio/worklets/",
-    "textureFormat": "ktx2",
-    "geometryFormat": "glb",
-    "compression": {
-      "geometry": "meshopt",
-      "texture": "basisu_etc1s"
-    },
-    "performance": {
-      "maxDrawCalls": 100,
-      "maxTriangles": 150000,
-      "maxTextureMemoryMB": 256,
-      "targetFPS": 60
-    }
+    "node": ">=18.0.0"
   }
 }
