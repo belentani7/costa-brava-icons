@@ -214,4 +214,4 @@ npm publish --access public ./dist/bluesail3d
 
 ## License
 
-MIT © BELENTANI
+All rights reserved © 2026 Pedro Belentani. No open-source license is granted: copying, modifying, distributing or commercially using this work requires prior written permission, except as required by law. Third-party components retain their respective licenses and previously granted licenses remain unaffected. See `LICENSE`.

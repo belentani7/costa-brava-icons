@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#082637">
+<title>Costa Brava Icons — Belentani</title>
+<meta name="description" content="Sistema gráfico compartido de las marcas BlueSails y Costa Brava.">
+<style>
+  :root{--bg:#061521;--panel:#0b2a3d;--line:#28546a;--ink:#f4fdff;--muted:#a6d9e2;--accent:#50c9cc}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(ellipse at 15% 0%,#15516a,#061521 60%);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100dvh}
+  .wrap{width:min(100%-32px,960px);margin:0 auto;padding:48px 0 32px}
+  .kicker{font-size:12px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+  h1{font-size:clamp(32px,6vw,52px);letter-spacing:-.03em;margin:10px 0 8px}
+  p.lede{color:var(--muted);max-width:56ch;margin:0 0 36px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+  figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px 20px 18px;text-align:center}
+  figure img{width:96px;height:96px;object-fit:contain;background:#fff;border-radius:16px;padding:6px}
+  figcaption{margin-top:14px}
+  figcaption strong{display:block;font-size:15px}
+  figcaption span{font-size:12px;color:var(--muted);word-break:break-all}
+  footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;font-size:12px;color:var(--muted);text-align:center}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <span class="kicker">Costa Brava · Belentani</span>
+  <h1>Costa Brava Icons</h1>
+  <p class="lede">Sistema gráfico compartido entre las marcas BlueSails, Catamaran Costa Brava y Despedidas. Los iconos de marca para PWA viven en <code>src/</code>; esta página es su escaparate.</p>
+  <section class="grid" aria-label="Iconos por marca">
+    <figure>
+      <img src="src/catamaran/icon.svg" alt="Icono Catamaran Costa Brava" width="96" height="96">
+      <figcaption><strong>Catamaran</strong><span>src/catamaran/icon.svg</span></figcaption>
+    </figure>
+    <figure>
+      <img src="src/bluesail/icon.svg" alt="Icono BlueSail" width="96" height="96">
+      <figcaption><strong>BlueSail</strong><span>src/bluesail/icon.svg</span></figcaption>
+    </figure>
+    <figure>
+      <img src="src/bluesail/icon-night.svg" alt="Icono BlueSail modo noche" width="96" height="96">
+      <figcaption><strong>BlueSail · noche</strong><span>src/bluesail/icon-night.svg</span></figcaption>
+    </figure>
+    <figure>
+      <img src="src/bluesail3d/icon.svg" alt="Icono BlueSail 3D" width="96" height="96">
+      <figcaption><strong>BlueSail 3D</strong><span>src/bluesail3d/icon.svg</span></figcaption>
+    </figure>
+    <figure>
+      <img src="src/despedidas/icon.svg" alt="Icono Despedidas Costa Brava" width="96" height="96">
+      <figcaption><strong>Despedidas</strong><span>src/despedidas/icon.svg</span></figcaption>
+    </figure>
+  </section>
+  <footer>© 2026 Pedro Belentani · Todos los derechos reservados — <a href="https://github.com/belentani7/costa-brava-icons">github.com/belentani7/costa-brava-icons</a></footer>
+</main>
+</body>
+</html>
