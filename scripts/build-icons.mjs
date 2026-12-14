@@ -121,7 +121,7 @@ function generatePackageJson(brand) {
     files: ['*.svg', '*.png', '*.webp', '*.mjs', '*.d.ts', 'manifest.json'],
     keywords: ['icons', 'pwa', 'costa-brava', brand],
     author: 'BELENTANI',
-    license: 'MIT'
+    license: 'UNLICENSED'
   }, null, 2);
 }
 
@@ -280,7 +280,7 @@ export * as bluesail3d from './bluesail3d/index.d.ts';
     files: ['dist', 'src'],
     keywords: ['icons', 'pwa', 'costa-brava', 'design-system'],
     author: 'BELENTANI',
-    license: 'MIT'
+    license: 'UNLICENSED'
   }, null, 2);
   writeFileSync(join(DIST_DIR, 'package.json'), rootPkg);
 
@@ -288,4 +288,4 @@ export * as bluesail3d from './bluesail3d/index.d.ts';
   console.log(`📁 Output: ${DIST_DIR}`);
 }
 
-build().catch(console.error);
+build().catch(error => { console.error(error); process.exitCode = 1; });
