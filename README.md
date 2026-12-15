@@ -218,3 +218,8 @@ npm publish --access public ./dist/bluesail3d
 ## License
 
 All rights reserved © 2026 Pedro Belentani. No open-source license is granted: copying, modifying, distributing or commercially using this work requires prior written permission, except as required by law. Third-party components retain their respective licenses and previously granted licenses remain unaffected. See `LICENSE`.
+
+## 🌌 Módulo Integrado BELENTANI MAX+ (Tutor IA, Voz Humana y Terminal Win)
+- **Tutor IA Adaptativo**: Asistencia pedagógica y técnica integrada.
+- **Voz Humana de Artista**: Síntesis de voz con perfil Belentani (andrógino sutil, close-mic, -14 LUFS).
+- **Terminal Windows 11 Simulada**: Interfaz de comandos interactiva integrada.

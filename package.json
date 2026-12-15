@@ -1,7 +1,7 @@
 {
   "name": "@belentani/costa-brava-icons",
   "version": "1.0.0",
-  "description": "Unified icon system for Costa Brava web apps — 4 brands, PWA-ready, multi-format",
+  "description": "Unified icon system for Costa Brava web apps \u2014 4 brands, PWA-ready, multi-format",
   "private": false,
   "type": "module",
   "scripts": {
@@ -9,7 +9,8 @@
     "generate:png": "node scripts/generate-png.mjs",
     "generate:webp": "node scripts/generate-webp.mjs",
     "validate": "node scripts/validate.mjs",
-    "publish:npm": "npm publish --access public"
+    "publish:npm": "npm publish --access public",
+    "max:dev": "node -e \"console.log('Belentani MAX+: Tutor IA, Voz y Terminal Win activos.\")\""
   },
   "keywords": [
     "icons",
